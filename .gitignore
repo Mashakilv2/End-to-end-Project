@@ -1,12 +1,10 @@
-.terraform*
-# Terraform state files
+# Terraform state files (SENSITIVE - DO NOT PUSH)
 *.tfstate
 *.tfstate.*
 *.tfstate.backup
 
 # Terraform directories
 .terraform/
-.terraform.lock.hcl
 
 # Crash log files
 crash.log
@@ -22,9 +20,10 @@ override.tf.json
 .terraformrc
 terraform.rc
 
-# Lambda zip (will be regenerated)
-lambda_function.zip
-
 # Python cache
 __pycache__/
 *.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
